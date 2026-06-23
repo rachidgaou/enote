@@ -1,0 +1,41 @@
+input{
+    background-color: rgb(230, 248, 241);
+    font-size: large;
+    font-weight: bold;
+}
+button{
+    width: 200px;
+    border: none;
+    font-size: large;
+    font-weight: bold;
+    margin: 10px;
+    cursor: pointer;
+}
+table{
+    border: 2px solid black;
+}
+tr{
+    border: 2px solid black; 
+}
+th{
+    border: 2px solid black;
+}
+.Li1{
+  color: rgb(48, 222, 48);
+
+}
+.links {
+  background-color: hwb(69 92% 5%);
+  width: max-content;
+  font-size: xx-large;
+  margin-left: 30%;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  
+}
+
+.links a {
+  text-decoration: none;
+  color: #161cd9;
+}
